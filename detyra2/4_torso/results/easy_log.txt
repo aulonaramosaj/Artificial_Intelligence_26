@@ -1,0 +1,69 @@
+Graph easy: n=1357, edges=2280
+
+Greedy min-degree order: 0.0 s, max width 22, cost 29601
+   greedy: 23 Pareto points, score = -1811845 (HV 1811845, 98.39% of the n x n box)
+
+HC (until convergence)
+   HC   15.0s  it=10541   cost=28925     best=28925     max width=22
+   HC   30.0s  it=22025   cost=27154     best=27154     max width=22
+   HC   45.0s  it=33440   cost=25897     best=25897     max width=22
+   HC   60.0s  it=44938   cost=24676     best=24676     max width=22
+   HC   75.0s  it=56812   cost=23560     best=23560     max width=22
+   HC   90.0s  it=68587   cost=22378     best=22378     max width=22
+   HC  105.0s  it=80488   cost=21247     best=21247     max width=22
+   HC  120.0s  it=91488   cost=20489     best=20489     max width=22
+   HC  135.0s  it=103326  cost=19671     best=19671     max width=20
+   HC  150.0s  it=115462  cost=19198     best=19198     max width=20
+   HC  165.0s  it=127492  cost=18514     best=18514     max width=19
+   HC  180.0s  it=139837  cost=18251     best=18251     max width=19
+   HC  195.0s  it=152250  cost=18041     best=18041     max width=19
+   HC  210.0s  it=164491  cost=17792     best=17792     max width=18
+   HC  225.0s  it=175819  cost=17683     best=17683     max width=18
+   HC  240.0s  it=181742  cost=17639     best=17639     max width=18
+   HC  255.0s  it=192723  cost=17569     best=17569     max width=18
+   HC  270.0s  it=201328  cost=17504     best=17504     max width=18
+   HC  285.0s  it=213594  cost=17403     best=17403     max width=18
+   HC  300.0s  it=225636  cost=17284     best=17284     max width=17
+   HC  315.0s  it=237990  cost=17243     best=17243     max width=17
+   HC  330.0s  it=250568  cost=17206     best=17206     max width=17
+   HC  345.0s  it=263028  cost=17168     best=17168     max width=17
+   HC  360.0s  it=275568  cost=17139     best=17139     max width=17
+   converged: no improvement in 2000 iterations
+   276197 iterations, 44978 accepted, 361 s, best cost 17139
+   HC: 18 Pareto points, score = -1824319 (HV 1824319, 99.07% of the n x n box)
+
+SA (until convergence)
+   SA   15.0s  it=12544   cost=29590     best=29388     max width=22  T=23.9
+   SA   30.0s  it=24007   cost=29288     best=29288     max width=22  T=0.5
+   converged: temperature cooled to the minimum
+   27150 iterations, 13514 accepted, 34 s, best cost 28965
+   SA: 23 Pareto points, score = -1812505 (HV 1812505, 98.43% of the n x n box)
+
+Summary (score = -HV, lower is better)
+   greedy   score = -1811845
+   HC       score = -1824319
+   SA       score = -1812505
+   all runs combined: 18 Pareto points, score = -1824319 (HV 1824319, 99.07% of the n x n box)
+   submitted: combined selection, score = -1824319
+
+   t (torso size = n - t) -> width
+   t=0     size=1357  width=17
+   t=539   size=818   width=16
+   t=865   size=492   width=15
+   t=881   size=476   width=14
+   t=917   size=440   width=13
+   t=950   size=407   width=12
+   t=964   size=393   width=11
+   t=979   size=378   width=10
+   t=996   size=361   width=9
+   t=1013  size=344   width=8
+   t=1031  size=326   width=7
+   t=1042  size=315   width=6
+   t=1051  size=306   width=5
+   t=1060  size=297   width=4
+   t=1068  size=289   width=3
+   t=1081  size=276   width=2
+   t=1337  size=20    width=1
+   t=1356  size=1     width=0
+
+Submission with 18 vectors written to results/easy_submission.json

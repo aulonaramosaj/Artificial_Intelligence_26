@@ -1,5 +1,7 @@
 # Detyra e parë semestrale – Teknikat e Painformuara të Kërkimit
 
+> **Detyra 2** (A*, SAT, CSP, Local Search) është te [detyra2/](detyra2/README.md).
+
 | # | Problemi | Algoritmi | Skedari |
 |---|----------|-----------|---------|
 | 1 | Social Golfers | DFS me Backtracking | [1_social_golfers/social_golfers.py](1_social_golfers/social_golfers.py) |

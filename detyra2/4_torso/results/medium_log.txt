@@ -1,0 +1,211 @@
+Graph medium: n=1399, edges=13799
+
+Greedy min-degree order: 0.6 s, max width 280, cost 352380
+   greedy: 281 Pareto points, score = -1602816 (HV 1602816, 81.89% of the n x n box)
+
+HC (until convergence)
+   HC   15.0s  it=2282    cost=352322    best=352322    max width=280
+   HC   30.0s  it=4506    cost=352317    best=352317    max width=280
+   HC   45.0s  it=6568    cost=352299    best=352299    max width=280
+   HC   60.0s  it=8481    cost=352020    best=352020    max width=280
+   HC   75.0s  it=10332   cost=351864    best=351864    max width=280
+   HC   90.0s  it=12138   cost=351650    best=351650    max width=280
+   HC  105.0s  it=13955   cost=351407    best=351407    max width=280
+   HC  120.0s  it=15594   cost=351023    best=351023    max width=280
+   HC  135.0s  it=17395   cost=350858    best=350858    max width=280
+   HC  150.1s  it=19214   cost=350521    best=350521    max width=280
+   HC  165.1s  it=21031   cost=350200    best=350200    max width=280
+   HC  180.1s  it=22871   cost=349773    best=349773    max width=280
+   HC  195.1s  it=24739   cost=349434    best=349434    max width=280
+   HC  210.1s  it=26549   cost=349109    best=349109    max width=280
+   HC  225.1s  it=28197   cost=348733    best=348733    max width=280
+   HC  240.1s  it=29103   cost=348622    best=348622    max width=280
+   HC  255.1s  it=30613   cost=348412    best=348412    max width=280
+   HC  270.1s  it=31896   cost=348202    best=348202    max width=280
+   HC  285.1s  it=33652   cost=347692    best=347692    max width=280
+   HC  300.1s  it=35362   cost=347469    best=347469    max width=280
+   HC  315.1s  it=37187   cost=347157    best=347157    max width=280
+   HC  330.1s  it=39085   cost=346602    best=346602    max width=280
+   HC  345.1s  it=40967   cost=345903    best=345903    max width=280
+   HC  360.1s  it=42841   cost=345396    best=345396    max width=280
+   HC  375.1s  it=44729   cost=344916    best=344916    max width=280
+   HC  390.1s  it=46624   cost=344068    best=344068    max width=280
+   HC  405.1s  it=48525   cost=340001    best=340001    max width=280
+   HC  420.2s  it=50368   cost=336446    best=336446    max width=280
+   HC  435.2s  it=52158   cost=330295    best=330295    max width=280
+   HC  450.2s  it=53974   cost=325701    best=325701    max width=280
+   HC  465.2s  it=55842   cost=319909    best=319909    max width=280
+   HC  480.2s  it=57622   cost=315176    best=315176    max width=280
+   HC  495.2s  it=59476   cost=310375    best=310375    max width=280
+   HC  510.2s  it=61289   cost=307779    best=307779    max width=280
+   HC  525.2s  it=63174   cost=305268    best=305268    max width=280
+   HC  540.2s  it=65156   cost=303343    best=303343    max width=280
+   HC  555.2s  it=67089   cost=301531    best=301531    max width=280
+   HC  570.2s  it=69021   cost=300222    best=300222    max width=280
+   HC  585.2s  it=70926   cost=298657    best=298657    max width=280
+   HC  600.2s  it=72886   cost=297254    best=297254    max width=280
+   HC  615.2s  it=74847   cost=296154    best=296154    max width=280
+   HC  630.2s  it=76818   cost=295147    best=295147    max width=280
+   HC  645.2s  it=78819   cost=294458    best=294458    max width=280
+   HC  660.2s  it=80825   cost=293649    best=293649    max width=280
+   HC  675.2s  it=82855   cost=293177    best=293177    max width=280
+   HC  690.2s  it=84873   cost=292542    best=292542    max width=280
+   HC  705.2s  it=86918   cost=291998    best=291998    max width=280
+   HC  720.2s  it=88969   cost=291219    best=291219    max width=280
+   HC  735.2s  it=90995   cost=290577    best=290577    max width=280
+   HC  750.2s  it=93092   cost=289729    best=289729    max width=280
+   HC  765.2s  it=95128   cost=289156    best=289156    max width=280
+   HC  780.2s  it=97196   cost=288539    best=288539    max width=280
+   HC  795.2s  it=99284   cost=288270    best=288270    max width=280
+   HC  810.2s  it=101362  cost=287879    best=287879    max width=280
+   HC  825.3s  it=103413  cost=287712    best=287712    max width=280
+   HC  840.3s  it=105462  cost=287282    best=287282    max width=280
+   HC  855.3s  it=107506  cost=287105    best=287105    max width=280
+   HC  870.3s  it=109552  cost=286977    best=286977    max width=280
+   HC  885.3s  it=111614  cost=286680    best=286680    max width=280
+   HC  900.3s  it=113667  cost=286350    best=286350    max width=280
+   HC  915.3s  it=115746  cost=286062    best=286062    max width=280
+   HC  930.3s  it=117859  cost=285731    best=285731    max width=280
+   HC  945.3s  it=119949  cost=285649    best=285649    max width=280
+   HC  960.3s  it=122022  cost=285581    best=285581    max width=280
+   HC  975.3s  it=124097  cost=285358    best=285358    max width=280
+   HC  990.3s  it=126181  cost=285251    best=285251    max width=280
+   HC 1005.3s  it=128246  cost=285170    best=285170    max width=280
+   HC 1020.3s  it=130291  cost=284993    best=284993    max width=280
+   HC 1035.3s  it=132331  cost=284842    best=284842    max width=280
+   HC 1050.3s  it=134387  cost=284756    best=284756    max width=280
+   HC 1065.3s  it=136464  cost=284503    best=284503    max width=280
+   HC 1080.3s  it=138521  cost=284386    best=284386    max width=280
+   HC 1095.3s  it=140586  cost=284245    best=284245    max width=280
+   HC 1110.3s  it=142674  cost=284101    best=284101    max width=280
+   HC 1125.3s  it=144664  cost=283970    best=283970    max width=280
+   HC 1140.3s  it=146742  cost=283729    best=283729    max width=280
+   HC 1155.3s  it=148807  cost=283579    best=283579    max width=280
+   HC 1170.3s  it=150891  cost=283451    best=283451    max width=280
+   HC 1185.3s  it=152953  cost=283240    best=283240    max width=280
+   HC 1200.3s  it=154983  cost=282956    best=282956    max width=280
+   HC 1215.4s  it=157049  cost=282802    best=282802    max width=280
+   HC 1230.4s  it=159140  cost=282664    best=282664    max width=280
+   HC 1245.4s  it=161226  cost=282301    best=282301    max width=280
+   HC 1260.4s  it=163241  cost=281577    best=281577    max width=280
+   HC 1275.4s  it=165276  cost=280782    best=280782    max width=280
+   HC 1290.4s  it=167279  cost=280212    best=280212    max width=280
+   HC 1305.4s  it=169280  cost=279732    best=279732    max width=280
+   HC 1320.4s  it=171263  cost=279264    best=279264    max width=280
+   HC 1335.4s  it=173189  cost=278958    best=278958    max width=280
+   HC 1350.4s  it=175236  cost=278455    best=278455    max width=280
+   HC 1365.4s  it=177366  cost=278332    best=278332    max width=280
+   HC 1380.4s  it=179527  cost=278043    best=278043    max width=280
+   HC 1395.4s  it=181721  cost=277927    best=277927    max width=280
+   HC 1410.4s  it=183854  cost=277612    best=277612    max width=280
+   HC 1425.4s  it=185914  cost=277323    best=277323    max width=280
+   HC 1440.4s  it=188043  cost=277065    best=277065    max width=280
+   HC 1455.4s  it=190170  cost=276995    best=276995    max width=280
+   HC 1470.4s  it=192267  cost=276535    best=276535    max width=280
+   HC 1485.4s  it=194370  cost=276357    best=276357    max width=280
+   HC 1500.4s  it=196503  cost=276273    best=276273    max width=280
+   HC 1515.4s  it=198586  cost=276069    best=276069    max width=280
+   HC 1530.4s  it=200654  cost=275940    best=275940    max width=280
+   HC 1545.4s  it=202817  cost=275879    best=275879    max width=280
+   HC 1560.4s  it=205033  cost=275532    best=275532    max width=280
+   HC 1575.4s  it=207232  cost=275216    best=275216    max width=280
+   HC 1590.4s  it=209431  cost=275005    best=275005    max width=280
+   HC 1605.4s  it=211644  cost=274733    best=274733    max width=280
+   HC 1620.4s  it=213852  cost=274615    best=274615    max width=280
+   HC 1635.4s  it=216031  cost=274508    best=274508    max width=280
+   HC 1650.5s  it=218183  cost=274400    best=274400    max width=280
+   HC 1665.5s  it=220357  cost=274369    best=274369    max width=280
+   HC 1680.5s  it=222542  cost=274285    best=274285    max width=280
+   HC 1695.5s  it=224761  cost=274203    best=274203    max width=280
+   HC 1710.5s  it=226957  cost=274170    best=274170    max width=280
+   HC 1725.5s  it=229139  cost=274150    best=274150    max width=280
+   HC 1740.5s  it=231337  cost=274134    best=274134    max width=280
+   HC 1755.5s  it=233605  cost=273991    best=273991    max width=280
+   HC 1770.5s  it=235858  cost=273914    best=273914    max width=280
+   HC 1785.5s  it=238094  cost=273764    best=273764    max width=280
+   HC 1800.5s  it=240322  cost=273622    best=273622    max width=280
+   HC 1815.5s  it=242606  cost=273560    best=273560    max width=280
+   HC 1830.5s  it=244845  cost=273531    best=273531    max width=280
+   HC 1845.5s  it=247037  cost=273460    best=273460    max width=280
+   HC 1860.5s  it=249253  cost=273453    best=273453    max width=280
+   HC 1875.5s  it=251226  cost=273437    best=273437    max width=280
+   HC 1890.5s  it=253054  cost=273432    best=273432    max width=280
+   HC 1905.5s  it=255145  cost=273423    best=273423    max width=280
+   HC 1920.5s  it=257262  cost=273419    best=273419    max width=280
+   HC 1935.5s  it=259382  cost=273320    best=273320    max width=280
+   HC 1950.5s  it=261523  cost=273272    best=273272    max width=280
+   HC 1965.5s  it=263628  cost=273241    best=273241    max width=280
+   HC 1980.5s  it=265745  cost=273120    best=273120    max width=280
+   HC 1995.5s  it=267801  cost=273061    best=273061    max width=280
+   HC 2010.5s  it=269948  cost=272981    best=272981    max width=280
+   HC 2025.5s  it=272134  cost=272952    best=272952    max width=280
+   HC 2040.5s  it=274295  cost=272924    best=272924    max width=280
+   HC 2055.5s  it=276425  cost=272862    best=272862    max width=280
+   HC 2070.5s  it=278605  cost=272851    best=272851    max width=280
+   HC 2085.5s  it=280756  cost=272827    best=272827    max width=280
+   HC 2100.5s  it=282948  cost=272819    best=272819    max width=280
+   HC 2115.6s  it=285163  cost=272797    best=272797    max width=280
+   HC 2130.6s  it=287339  cost=272759    best=272759    max width=280
+   HC 2145.6s  it=289492  cost=272743    best=272743    max width=280
+   HC 2160.6s  it=291601  cost=272733    best=272733    max width=280
+   HC 2175.6s  it=293698  cost=272721    best=272721    max width=280
+   HC 2190.6s  it=295881  cost=272714    best=272714    max width=280
+   HC 2205.6s  it=298036  cost=272702    best=272702    max width=280
+   HC 2220.6s  it=300160  cost=272690    best=272690    max width=280
+   HC 2235.6s  it=302311  cost=272684    best=272684    max width=280
+   HC 2250.6s  it=304520  cost=272675    best=272675    max width=280
+   HC 2265.6s  it=306690  cost=272670    best=272670    max width=280
+   HC 2280.6s  it=308890  cost=272594    best=272594    max width=280
+   HC 2295.6s  it=311101  cost=272574    best=272574    max width=280
+   HC 2310.6s  it=313268  cost=272572    best=272572    max width=280
+   converged: no improvement in 2000 iterations
+   313729 iterations, 44796 accepted, 2314 s, best cost 272572
+   HC: 281 Pareto points, score = -1681757 (HV 1681757, 85.93% of the n x n box)
+
+SA (until convergence)
+   SA   15.0s  it=2851    cost=355680    best=352318    max width=283  T=3813.2
+   SA   30.0s  it=5581    cost=352320    best=352317    max width=280  T=1514.7
+   SA   45.0s  it=8219    cost=355599    best=352210    max width=283  T=633.3
+   SA   60.0s  it=10757   cost=353378    best=352210    max width=281  T=264.8
+   SA   75.0s  it=12975   cost=353298    best=352210    max width=281  T=122.7
+   SA   90.0s  it=15037   cost=351999    best=351957    max width=280  T=59.8
+   SA  105.0s  it=17018   cost=352037    best=351939    max width=280  T=30.7
+   SA  120.0s  it=18932   cost=352044    best=351939    max width=280  T=15.8
+   SA  135.0s  it=20838   cost=351962    best=351925    max width=280  T=8.5
+   SA  150.0s  it=22758   cost=351877    best=351805    max width=280  T=4.4
+   SA  165.0s  it=24635   cost=351720    best=351689    max width=280  T=2.2
+   SA  180.1s  it=26572   cost=351476    best=351472    max width=280  T=1.2
+   converged: temperature cooled to the minimum
+   27150 iterations, 12692 accepted, 185 s, best cost 351311
+   SA: 281 Pareto points, score = -1603911 (HV 1603911, 81.95% of the n x n box)
+
+Summary (score = -HV, lower is better)
+   greedy   score = -1602816
+   HC       score = -1681757
+   SA       score = -1603911
+   all runs combined: 281 Pareto points, score = -1681757 (HV 1681757, 85.93% of the n x n box)
+   submitted: combined selection, score = -1681757
+
+   t (torso size = n - t) -> width
+   t=0     size=1399  width=280
+   t=514   size=885   width=263
+   t=532   size=867   width=247
+   t=779   size=620   width=221
+   t=792   size=607   width=208
+   t=806   size=593   width=194
+   t=832   size=567   width=168
+   t=859   size=540   width=142
+   t=943   size=456   width=137
+   t=1058  size=341   width=122
+   t=1080  size=319   width=113
+   t=1101  size=298   width=104
+   t=1125  size=274   width=94
+   t=1144  size=255   width=86
+   t=1167  size=232   width=76
+   t=1188  size=211   width=67
+   t=1219  size=180   width=57
+   t=1247  size=152   width=48
+   t=1351  size=48    width=30
+   t=1380  size=19    width=15
+
+Submission with 20 vectors written to results/medium_submission.json
